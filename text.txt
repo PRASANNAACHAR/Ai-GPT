@@ -1,0 +1,5 @@
+greatstack ai chatbot video ended: 2:47:20
+
+
+packages used
+prismjs used to code highlight , react-markdown used to content structure openai,
